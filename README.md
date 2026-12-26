@@ -2,7 +2,9 @@
 
 一款面向香港城市大学授课型硕士生的独立排课工具。搜索在读专业，比较不同班次，再把 A 学期、B 学期和暑期安排到同一份学年计划中。
 
-**[选课与导入指引](docs/01-学生操作与导入.md)**　·　[数据与规则](docs/04-数据与规则.md)　·　[校方课程目录](https://www.cityu.edu.hk/en/academic/catalogue)
+**[打开线上课表](https://cityu-planner-nick-cloudbase-d9gkay1fica10168c.webapps.tcloudbase.com/)**　·　**[选课与导入指引](docs/01-学生操作与导入.md)**　·　[数据与规则](docs/04-数据与规则.md)　·　[校方课程目录](https://www.cityu.edu.hk/en/academic/catalogue)
+
+首次使用 CloudBase 默认域名时，会看到腾讯云的[页面访问提示](https://docs.cloudbase.net/service/alias)。阅读提示后，等倒计时结束，点击“确定访问”进入课表。模拟排课无需输入学号或密码。
 
 ![选课首页，展示专业列表、学分进度和示例课表](docs/preview.webp)
 

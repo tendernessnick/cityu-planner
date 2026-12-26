@@ -1,0 +1,59 @@
+{
+  "name": "cityu-planner",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "tsx --test tests/*.test.ts",
+    "check": "npm run test && npm run build",
+    "data:check": "tsx scripts/check.ts",
+    "data:pack": "tsx scripts/pack.ts",
+    "test:browser": "node tests/browser.mjs",
+    "test:homepage": "node tests/homepage.mjs",
+    "data:collect": "tsx scripts/collect/run.ts",
+    "data:replay": "tsx scripts/collect/run.ts --replay",
+    "test:visual": "node tests/visual.mjs",
+    "start": "node scripts/serve.mjs",
+    "release": "npm run check && npm run data:check && tsx scripts/release.ts",
+    "test:programmes": "node tests/programmes.mjs",
+    "test:terms": "node tests/term-flow.mjs",
+    "test:tabs": "node tests/multi-tab.mjs",
+    "test:refresh": "node tests/refresh.mjs",
+    "test:preflight": "node tests/preflight.mjs",
+    "test:cross": "node tests/browser.mjs chrome msedge webkit firefox",
+    "test:collector": "tsx tests/collector.replay.ts",
+    "test:release": "node tests/release.mjs",
+    "docs:images": "node tests/guide.mjs",
+    "prebuild": "node scripts/notices.mjs",
+    "format": "prettier --write src scripts server tests vite.config.ts",
+    "format:check": "prettier --check src scripts server tests vite.config.ts"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "fflate": "0.8.4",
+    "idb-keyval": "6.3.0",
+    "lucide-react": "1.96.0",
+    "papaparse": "5.7.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@types/node": "26.6.12",
+    "@types/papaparse": "5.5.3",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "opencc-js": "1.4.2",
+    "playwright": "1.66.1",
+    "prettier": "3.10.3",
+    "tsx": "4.23.16",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
+  }
+}

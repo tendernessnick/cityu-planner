@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.xlsx binary
+*.webp binary
+*.png binary
+*.zip binary
+public/third-party.txt -text
+data/profiles/**/*.json -text
+public/data/*.json -text
